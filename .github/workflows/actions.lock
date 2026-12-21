@@ -6,6 +6,7 @@ workflows:
     '.github/workflows/checks.yml':
         - 'actions/checkout@v7'
         - 'cachix/install-nix-action@v31'
+        - 'cachix/install-nix-action@v32'
         - 'github/codeql-action@v4'
     '.github/workflows/galaxy-publish.yml':
         - 'actions/checkout@v7'
@@ -46,6 +47,11 @@ dependencies:
     'cachix/install-nix-action@v31':
         ref: 'v31'
         commit: 'sha1-3dc140bfc76c49fbd4dd958429132e3746bcb086'
+        owner_id: 36824654
+        repo_id: 212301524
+    'cachix/install-nix-action@v32':
+        ref: 'v32'
+        commit: 'sha1-f0447bf06aa65bf41cbcb8dc59be1676534b620c'
         owner_id: 36824654
         repo_id: 212301524
     'github/codeql-action@v4':
