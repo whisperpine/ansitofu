@@ -1,2 +1,2 @@
 [default]
-extend-ignore-re = ['HashiCorp']
+extend-ignore-re = ["HashiCorp"]
