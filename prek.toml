@@ -76,6 +76,14 @@ pass_filenames = false
 priority = 100
 
 [[repos.hooks]]
+id = "bun-fmt"
+name = "check formatting by bun fmt"
+language = "system"
+entry = "bun fmt --check"
+pass_filenames = false
+priority = 100
+
+[[repos.hooks]]
 id = "commit-msg"
 name = "check commit message"
 language = "system"
