@@ -67,6 +67,18 @@ jobs:
           tombi format --check --error-on-warnings
           tombi lint --error-on-warnings
 
+  bun-fmt:
+    name: check formatting by bun fmt
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: cachix/install-nix-action@v32
+      - name: Run bun fmt command
+        shell: nix shell --inputs-from . nixpkgs#bun --quiet --command bash {0}
+        run: bun fmt --check
+
   ansible-lint:
     name: ansible lint
     runs-on: ubuntu-latest
