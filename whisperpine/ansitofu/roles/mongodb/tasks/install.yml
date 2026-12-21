@@ -18,7 +18,10 @@
     architectures: [amd64]
     signed_by: "{{ mongodb_key_file }}"
     uris: ["{{ mongodb_repo_url }}"]
-    suites: ["{{ ansible_facts['distribution_release'] }}/mongodb-org/{{ mongodb_version }}"]
+    suites:
+      [
+        "{{ ansible_facts['distribution_release'] }}/mongodb-org/{{ mongodb_version }}",
+      ]
     components: [multiverse]
     state: present
 
@@ -28,18 +31,3 @@
     state: present
     update_cache: true
   no_log: true
-
-## For debug only.
-# - name: Stop the mongodb service
-#   ansible.builtin.systemd:
-#     name: mongod
-#     state: stopped
-#   no_log: true
-
-## For debug only.
-# - name: Ensure the mongodb service is started
-#   ansible.builtin.systemd:
-#     name: mongod
-#     state: started
-#     enabled: true
-#   no_log: true
