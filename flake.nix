@@ -32,6 +32,7 @@
               zizmor # lint github actions
               prek # better pre-commit
               rumdl # markdown linter
+              tombi # toml formatter and linter
               yq # yaml parser
 
               # --- automation --- #
