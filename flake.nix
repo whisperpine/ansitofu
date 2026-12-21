@@ -27,7 +27,7 @@
               just # just a command runner
               cocogitto # conventional commit toolkit
               git-cliff # changelog generator
-              trivy # scan security issues
+              bun # all-in-one js/ts toolkit
               typos # check misspelling
               zizmor # lint github actions
               prek # better pre-commit
